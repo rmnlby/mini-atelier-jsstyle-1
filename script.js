@@ -17,3 +17,10 @@ skill.forEach((item) => {
 
 title.style.color = "steelblue";
 title.style.textAlign = "center";
+
+
+const newDiv = document.createElement("div");
+const newContent = document.createTextNode("Salut à tous les amis!");
+newDiv.appendChild(newContent);
+const currentDiv = document.getElementById("div1");
+document.body.insertBefore(newDiv, currentDiv);
