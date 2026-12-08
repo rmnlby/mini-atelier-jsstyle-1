@@ -4,7 +4,7 @@ console.log(title);
 title.textContent = "Profil de Kuro";
 
 const avatar = document.querySelector(".avatar");
-avatar.src = "https://placecats.com/201/200";
+avatar.src = "https://placecats.com/202/200";
 avatar.alt = "Kuro, un chat pas roux normalement";
 
 const biography = document.querySelector(".bio");
